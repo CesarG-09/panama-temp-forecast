@@ -1,6 +1,6 @@
 {
   "hoy": "2026-12-23",
-  "generado": "2026-12-23T13:00-05:00",
+  "generado": "2026-12-23T16:33-05:00",
   "temp_actual": null,
   "pico_hoy": null,
   "curva_hoy": [
@@ -34,15 +34,15 @@
     },
     {
       "hora": 7,
-      "temp_c": 25.7
+      "temp_c": 25.8
     },
     {
       "hora": 8,
-      "temp_c": 27.3
+      "temp_c": 27.4
     },
     {
       "hora": 9,
-      "temp_c": 29.2
+      "temp_c": 29.3
     },
     {
       "hora": 10,
@@ -50,15 +50,27 @@
     },
     {
       "hora": 11,
-      "temp_c": 32.4
+      "temp_c": 31.9
     },
     {
       "hora": 12,
-      "temp_c": 32.7
+      "temp_c": 32.3
     },
     {
       "hora": 13,
-      "temp_c": 33.0
+      "temp_c": 32.3
+    },
+    {
+      "hora": 14,
+      "temp_c": 32.6
+    },
+    {
+      "hora": 15,
+      "temp_c": 32.4
+    },
+    {
+      "hora": 16,
+      "temp_c": 31.9
     }
   ],
   "convergencia_hoy": [],
