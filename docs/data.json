@@ -1,44 +1,44 @@
 {
-  "hoy": "2026-12-23",
-  "generado": "2026-12-23T16:33-05:00",
+  "hoy": "2026-12-24",
+  "generado": "2026-12-24T12:51-05:00",
   "temp_actual": null,
   "pico_hoy": null,
   "curva_hoy": [
     {
       "hora": 0,
-      "temp_c": 26.6
-    },
-    {
-      "hora": 1,
-      "temp_c": 26.5
-    },
-    {
-      "hora": 2,
-      "temp_c": 26.1
-    },
-    {
-      "hora": 3,
-      "temp_c": 26.0
-    },
-    {
-      "hora": 4,
       "temp_c": 25.9
     },
     {
-      "hora": 5,
-      "temp_c": 25.7
-    },
-    {
-      "hora": 6,
-      "temp_c": 25.5
-    },
-    {
-      "hora": 7,
+      "hora": 1,
       "temp_c": 25.8
     },
     {
+      "hora": 2,
+      "temp_c": 25.5
+    },
+    {
+      "hora": 3,
+      "temp_c": 25.3
+    },
+    {
+      "hora": 4,
+      "temp_c": 25.2
+    },
+    {
+      "hora": 5,
+      "temp_c": 25.1
+    },
+    {
+      "hora": 6,
+      "temp_c": 25.1
+    },
+    {
+      "hora": 7,
+      "temp_c": 25.6
+    },
+    {
       "hora": 8,
-      "temp_c": 27.4
+      "temp_c": 27.2
     },
     {
       "hora": 9,
@@ -50,27 +50,11 @@
     },
     {
       "hora": 11,
-      "temp_c": 31.9
-    },
-    {
-      "hora": 12,
-      "temp_c": 32.3
-    },
-    {
-      "hora": 13,
-      "temp_c": 32.3
-    },
-    {
-      "hora": 14,
-      "temp_c": 32.6
-    },
-    {
-      "hora": 15,
       "temp_c": 32.4
     },
     {
-      "hora": 16,
-      "temp_c": 31.9
+      "hora": 12,
+      "temp_c": 33.0
     }
   ],
   "convergencia_hoy": [],
