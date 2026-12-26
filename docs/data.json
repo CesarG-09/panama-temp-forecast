@@ -1,6 +1,6 @@
 {
   "hoy": "2026-12-26",
-  "generado": "2026-12-26T15:26-05:00",
+  "generado": "2026-12-26T16:00-05:00",
   "temp_actual": null,
   "pico_hoy": {
     "pico_pred": 31.8,
@@ -74,6 +74,10 @@
     {
       "hora": 15,
       "temp_c": 31.2
+    },
+    {
+      "hora": 16,
+      "temp_c": 30.4
     }
   ],
   "convergencia_hoy": [
